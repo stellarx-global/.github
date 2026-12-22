@@ -4,7 +4,7 @@
 
 **Real-data science tools, mobile biology labs & AI-native MCP integrations**
 
-**[ Wwai Bio Web ](https://wwaibio.com/)** · **[ 简体中文 ](https://wwaibio.com/zh-Hans)** · **[ Android App (Google Play) ](https://play.google.com/store/apps/details?id=com.stellarx.wwai&hl=en)** · **[ iOS App (App Store) ](https://apps.apple.com/us/app/wwai/id6800639725)** · **[ Specimen Atlas ](https://github.com/stellarx-global/wwai-bio-microscope/blob/main/docs/SPECIMEN_ATLAS_EN.md)** · **[ Official MCP Registry ](https://registry.modelcontextprotocol.io/v0/servers?search=wwaibio)**
+**[ Wwai Bio Web ](https://wwaibio.com/?utm_source=github&utm_medium=org_profile&utm_campaign=wwai_bio)** · **[ 简体中文 ](https://wwaibio.com/zh-Hans?utm_source=github&utm_medium=org_profile&utm_campaign=wwai_bio)** · **[ Android App (Google Play) ](https://play.google.com/store/apps/details?id=com.stellarx.wwai&hl=en)** · **[ iOS App (App Store) ](https://apps.apple.com/us/app/wwai/id6800639725)** · **[ Specimen Atlas ](https://github.com/stellarx-global/wwai-bio-microscope/blob/main/docs/SPECIMEN_ATLAS_EN.md)** · **[ Official MCP Registry ](https://registry.modelcontextprotocol.io/v0/servers?search=wwaibio)**
 
 </div>
 
@@ -16,7 +16,7 @@
 
 | Surface | Link | Highlights |
 | :--- | :--- | :--- |
-| **Web Digital Microscope** | [https://wwaibio.com](https://wwaibio.com/) · [中文版](https://wwaibio.com/zh-Hans) | Browser gigapixel pan/zoom, calibrated scale bars, 860 indexed URLs |
+| **Web Digital Microscope** | [https://wwaibio.com](https://wwaibio.com/?utm_source=github&utm_medium=org_profile&utm_campaign=wwai_bio) · [中文版](https://wwaibio.com/zh-Hans?utm_source=github&utm_medium=org_profile&utm_campaign=wwai_bio) | Browser gigapixel pan/zoom, calibrated scale bars, 860 indexed URLs |
 | **Android App** | [Google Play (`com.stellarx.wwai`)](https://play.google.com/store/apps/details?id=com.stellarx.wwai&hl=en) | Mobile biology lab on Android phones & tablets |
 | **iOS App** | [App Store (`id6800639725`)](https://apps.apple.com/us/app/wwai/id6800639725) | Native iPhone & iPad optical microscopy viewer |
 | **AI MCP Connector** | [`stellarx-global/wwai-bio-microscope`](https://github.com/stellarx-global/wwai-bio-microscope) | Remote Streamable HTTP `https://mcp.wwaibio.com/mcp` · Registry `com.wwaibio/microscope` |
